@@ -39,3 +39,9 @@ Tato pravidla se kontrolují při opravách i v rámci automatických testů.
 - Odevzdávejte čisté commity – každý commit má mít jasný popis.
 - Neposílejte do repozitáře soubory, které tam nepatří (např. vendor/, .idea/).
 - Commitujte postupně, ne až před deadlinem.
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
